@@ -1,0 +1,913 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 'Alegreya';
+    text-transform: uppercase;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.main-title {
+    font-size: 8.4rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+    line-height: auto;
+}
+
+.sub-title {
+    color: var(--primary_color);
+    font-size: 2.4rem;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||-------------header------------------|| */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: black;
+    z-index: 9999;
+}
+
+section {
+    padding-top: 20rem;
+}
+
+:root {
+    --primary_color: #C8191C;
+    --secondary_color: #ffffff;
+}
+
+.navbar-toggler {
+    border: none;
+    color: var(--secondary_color);
+    background-color: var(--primary_color);
+
+
+}
+
+header ul .nav-link {
+    color: var(--secondary_color);
+    font-size: 1.8rem;
+    margin: 0 2.5rem;
+    font-weight: bold;
+}
+
+header .nav-item .nav-link.active {
+    color: var(--secondary_color);
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||-------------hero--------------------|| */
+#hero {
+    position: relative;
+    background-image: linear-gradient(#000000 50%, var(--primary_color)159%);
+    width: 100%;
+    height: 100vh;
+}
+
+.btn {
+    width: 30rem;
+    padding: 1rem 0;
+    font-size: 2.4rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+    background-color: var(--primary_color);
+    margin-top: 3.5rem;
+    transition: all 0.25s;
+
+}
+
+.herodata span {
+    color: var(--primary_color);
+}
+
+.btn:hover {
+    background-color: #970608;
+    color: white;
+}
+
+#hero::before {
+    content: '';
+    inset: 0;
+    position: absolute;
+    background-image: url(../image/banner.png);
+    background-size: cover;
+    background-position: center center;
+}
+
+.herodata {
+    padding-top: 13.5rem;
+    text-align: center;
+    position: relative;
+    z-index: 99;
+}
+
+.herodata h1 {
+    color: var(--secondary_color);
+    font-size: 13rem;
+    font-weight: bold;
+    line-height: 16rem;
+}
+
+.herodata p {
+    color: var(--secondary_color);
+    font-size: 1.8rem;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 5.5rem;
+    margin-bottom: 3.5rem;
+}
+
+.container-fluid {
+    z-index: 999;
+}
+
+
+
+
+
+
+
+/* ||-------------------------------------|| */
+
+
+/* ||-------------sign--------------------|| */
+#sign {
+
+    background-image: linear-gradient(0deg, #000000 50%, var(--primary_color)159%);
+}
+
+#sign .col {
+    margin: 0 5.25rem;
+
+}
+
+.signdata h4 {
+    font-size: 5.4rem;
+    font-weight: bold;
+    margin-top: 2rem;
+    color: var(--secondary_color);
+}
+
+.signs {
+    gap: 3rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+#sign h6 {
+    text-align: start;
+
+    font-weight: bold;
+}
+
+#sign h2 {
+    margin-top: 1.2rem;
+    text-align: start;
+
+}
+
+.aboutimage img {
+    max-width: 100%;
+    padding-right: 11.5rem;
+    border-right: 3px solid var(--secondary_color);
+}
+
+.aboutdata p {
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: auto;
+    color: var(--secondary_color);
+    text-align: start;
+    padding-top: 10rem;
+    max-width: 58rem;
+}
+
+.button1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10.5rem;
+
+}
+
+.aboutinfo {
+    margin-left: 11.5rem;
+}
+
+.aboutrow {
+    padding: 20rem 0;
+    row-gap: 3.5rem;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||-------------Team--------------------|| */
+#Team {
+    background-image: linear-gradient(#000000 50%, var(--primary_color)159%);
+
+}
+
+.trow {
+    padding-right: 4.4rem;
+    row-gap: 3.5rem;
+}
+
+.trow p {
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: auto;
+    color: var(--secondary_color);
+    text-align: start;
+    padding-top: 10rem;
+    max-width: 58rem;
+}
+
+.tcoldata {
+    margin-top: 10.4rem;
+}
+
+.trow h3 {
+    margin-top: 10.3rem;
+    font-size: 12rem;
+    color: var(--secondary_color);
+    font-weight: bold;
+    line-height: auto;
+}
+
+.teamdata {
+    padding-right: 4.4rem;
+}
+
+.trow {
+    padding-left: 4.4rem;
+}
+
+.tirow img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||-------------analysis--------------------|| */
+#SERVICES {
+    background-image: linear-gradient(0deg, #000000 50%, var(--primary_color)159%);
+
+}
+
+.srow {
+    margin-top: 10rem;
+    padding: 5rem 6rem;
+    gap: 7.7rem 0;
+}
+
+.adata h4 {
+    margin-top: 5rem;
+    font-size: 4.5rem;
+    font-weight: bold;
+    /* margin-top: 2rem; */
+    color: var(--secondary_color);
+}
+
+.adata p {
+    margin-top: 2rem;
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: auto;
+    color: var(--secondary_color);
+    /* text-align: start; */
+}
+
+.aimage img {
+    width: 100%;
+    height: 35rem;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.stitle {
+    text-align: center;
+}
+
+.mtitle {
+    text-align: center;
+}
+
+.adata {
+    padding: 6rem;
+    border: 2px solid white;
+
+}
+
+.astro:nth-child(odd) .adata {
+    margin-left: 4.2rem;
+    margin-right: 7.5rem;
+}
+
+.astro:nth-child(even) .adata {
+    margin-right: 4.2rem;
+    margin-left: 7.5rem;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------why---------------------|| */
+#why {
+    background-image: linear-gradient(#000000 50%, var(--primary_color)159%);
+
+}
+
+.wrow {
+
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    row-gap: 4rem;
+}
+
+.wdata {
+    margin: 0 2rem;
+}
+
+.wdata h5 {
+    text-align: center;
+    color: var(--secondary_color);
+    font-size: 3.2rem;
+    font-weight: bold;
+
+}
+
+.wdata img {
+    height: 15rem;
+}
+
+.wdata p {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 400;
+
+    color: var(--secondary_color);
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------Horoscope---------------------|| */
+#Horoscope {
+    background-image: linear-gradient(0deg, #000000 50%, var(--primary_color)159%);
+
+}
+
+.hdetail {
+    display: flex;
+    align-items: center;
+
+}
+
+
+.hsdetail {
+    display: flex;
+    align-items: center;
+
+}
+
+.hdata h3 {
+    font-size: 5.4rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+}
+
+.hdata p {
+    font-size: 1.8rem;
+    color: var(--secondary_color);
+}
+
+.hstart {
+    margin-right: auto;
+}
+
+.hend {
+    margin-left: auto;
+}
+
+.hrow {
+    margin-top: 10rem;
+}
+
+.hlogo img {
+    width: 18rem;
+}
+
+.hlogo {
+    margin-right: 6rem;
+}
+
+.button2 {
+    margin-top: 10rem;
+    display: flex;
+    justify-content: center;
+}
+
+.views {
+    margin-top: 10rem;
+    justify-content: space-between;
+}
+
+.hmain {
+    font-size: 8.4rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+    line-height: auto;
+}
+
+.hsub {
+    color: var(--primary_color);
+    font-size: 2.4rem;
+}
+
+.cust {
+    padding: 2rem;
+    text-align: center;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------Appointment---------------------|| */
+#Appointment {
+    background-image: linear-gradient(#000000 50%, var(--primary_color)159%);
+
+}
+
+.approw:nth-child(odd) .left {
+    margin-left: 4rem;
+    margin-right: 4rem;
+}
+
+.approw:nth-child(even) .left {
+    margin-right: 4rem;
+    margin-left: 4rem;
+}
+
+.approw input {
+
+    background-color: transparent;
+    border: 2px solid white;
+    color: var(--secondary_color);
+    font-size: 2.4rem;
+    font-weight: 400;
+    width: 100%;
+    padding: 1.5rem 2.5rem;
+    align-content: center;
+
+}
+
+.approw select {
+
+    margin-right: 2rem;
+    background-color: transparent;
+    border: 2px solid white;
+    color: var(--secondary_color);
+    font-size: 2.4rem;
+    font-weight: 400;
+    width: 100%;
+    padding: 1.5rem 2.5rem;
+    align-content: center;
+
+
+}
+
+.approw option {
+    color: black;
+}
+
+.approw label {
+
+    font-size: 3.2rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+}
+
+.appointrow {
+    display: flex;
+
+    gap: 3.5rem 0;
+}
+
+.approw {
+    gap: 3rem 0;
+}
+
+.arrow {
+    font-size: 2.4rem
+}
+
+.appcol {
+
+    align-content: center;
+}
+
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------Client---------------------|| */
+
+
+#CLIENT {
+    background-image: linear-gradient(0deg, #000000 54%, var(--primary_color) 168%);
+}
+
+.line {
+    text-align: center;
+    margin-bottom: 10rem;
+}
+
+
+
+.swiper {
+    width: 100%;
+    height: 100%;
+    padding: 0 7rem;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.myswiper .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.line img {
+    height: 30rem;
+}
+
+.climg img {
+    width: 100%;
+    object-fit: cover;
+    object-position: top center;
+    height: 50rem;
+}
+
+
+.client {
+    margin: 0 10rem;
+}
+
+.cldata {
+    margin-top: 10rem;
+}
+
+.cldata p {
+    color: var(--secondary_color);
+    font-size: 1.8rem;
+    font-weight: 500;
+    text-align: start;
+}
+
+.cldata h3 {
+    color: var(--secondary_color);
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: start;
+    margin-top: 3rem;
+}
+
+.cldata .vector {
+    position: absolute;
+    top: -4rem;
+    left: -2rem;
+    width: 9rem;
+    height: 8rem;
+}
+
+#CLIENT .swiper-button-next,
+#CLIENT .swiper-button-prev {
+    color: #ffffff;
+}
+
+#CLIENT .swiper-button-next:after,
+#CLIENT .swiper-button-prev:after {
+    font-size: 3rem;
+}
+
+#CLIENT .swiper-button-next,
+#CLIENT .swiper-button-prev {
+    color: var(--secondary_color);
+    font-size: 3rem;
+
+}
+
+.cldata {
+    position: relative;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+    font-size: 4rem;
+}
+
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------MEMBERSHIP---------------------|| */
+#MEMBERSHIP {
+    width: 100%;
+    background-image: linear-gradient(#514242 -19%, #2E0A05 52%, #000000 141%);
+    position: relative;
+    padding: 14rem 0;
+
+
+}
+
+.member p {
+    text-align: center;
+
+    /* z-index: 999; */
+    font-size: 1.8rem;
+    color: var(--secondary_color);
+    margin-top: 2rem;
+}
+
+#MEMBERSHIP::before {
+    position: absolute;
+    content: '';
+    width: 80% 100%;
+    inset: 0;
+    background-image: url(../image/banner2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+#MEMBERSHIP .container {
+    position: relative;
+    z-index: 999;
+    text-align: center;
+}
+
+/* 
+.member {
+    
+} */
+
+.button3 {
+
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------MEMBERSHIP---------------------|| */
+#PRICE {
+    background-image: linear-gradient(#000000 50%, var(--primary_color)159%);
+
+}
+
+.pltitle {
+    margin-bottom: 8rem;
+}
+
+.pcol h6 {
+    text-align: center;
+    font-size: 2.4rem;
+    color: var(--secondary_color);
+    font-weight: bold;
+}
+
+.pcol h4 {
+    margin-top: 3rem;
+    font-size: 7.2rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+}
+
+.pcol span {
+    font-size: 2.4rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+}
+
+.plan {
+    align-items: center;
+    text-align: center;
+    margin-top: 3rem;
+    display: flex;
+}
+
+.pcol p {
+    text-align: center;
+    margin-left: 1.5rem;
+    font-size: 1.8rem;
+    color: var(--secondary_color);
+}
+
+.planprice {
+    padding: 6rem 6rem;
+    margin: 0 5rem;
+    border: 2px solid white;
+}
+
+.planprice:hover {
+    background-color: #C8191C;
+
+}
+
+.planprice:hover .btn {
+    background-color: var(--secondary_color);
+    color: #C8191C;
+
+}
+
+.button4 {
+
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------BLOG---------------------|| */
+#BLOG {
+    background-image: linear-gradient(#000000 50%, var(--primary_color)159%);
+
+}
+
+.brow {
+    margin-top: 6rem;
+    gap: 8rem 0;
+}
+
+
+
+.brow img {
+    width: 100%;
+    height: 45rem;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.blogdata {
+    margin-top: 6rem;
+}
+
+.brow:nth-child(odd) .blogdeatail {
+    margin-left: 0;
+    margin-right: 5rem;
+}
+
+.brow:nth-child(even) .blogdeatail {
+    margin-right: 0rem;
+    margin-left: 5rem;
+}
+
+.blogdata h6 {
+    padding: 0 6.3rem 2rem 0;
+    font-size: 2.4rem;
+    font-weight: bold;
+    color: white;
+}
+
+.blogdata p {
+    font-size: 1.8rem;
+    color: white;
+}
+
+.blogdata span {
+    color: #0085FF;
+}
+
+/* ||-------------------------------------|| */
+
+
+/* ||---------------FOOTER---------------------|| */
+footer {
+    padding-top: 20rem;
+    background-image: linear-gradient(0DEG, #000000 50%, var(--primary_color)159%);
+
+}
+
+.flogo {
+    display: flex;
+
+
+}
+
+.fimage img {
+    height: 6.71rem;
+    width: 100%;
+}
+
+.flogo h5 {
+    /* margin-right: auto; */
+    text-align: center;
+    padding: 0.5rem 1.5rem 0 1.5rem;
+    font-size: 2.6rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+}
+
+.fcol h6 {
+    font-size: 3.2rem;
+    font-weight: bold;
+    color: var(--secondary_color);
+}
+
+.fcol a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--secondary_color);
+    font-size: 1.8rem;
+
+}
+
+
+
+.mapimage img {
+    margin-top: 2rem;
+
+    width: 250px;
+    object-fit: cover;
+    object-position: center center;
+
+
+}
+
+.frow {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4rem 2rem;
+}
+
+.fcol p {
+    margin-top: 1rem;
+    font-size: 1.8rem;
+    color: var(--secondary_color);
+    max-width: 30rem;
+}
+
+.fcol i {
+    margin-right: 2rem;
+}
+
+.fline {
+    border: 2px solid var(--secondary_color);
+    margin: 2rem 0;
+    width: 100%;
+
+}
+
+
+/* -----------copyright------------- */
+.copyright p {
+    font-size: 1.8rem;
+    color: var(--secondary_color);
+    margin-bottom: 3rem;
+}
+
+.copyright {
+    padding: 5rem 0;
+    text-align: center;
+}

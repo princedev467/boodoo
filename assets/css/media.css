@@ -1,0 +1,1483 @@
+/* 0 -575 extra small 1rem=8px  small  */
+@media screen and (max-width: 575px) {
+    html {
+        font-size: 50%;
+    }
+
+    .signdata h4 {
+        font-size: 3.1rem;
+    }
+
+    header ul .nav-link {
+        margin: 0;
+    }
+
+    .signs {
+
+        justify-content: center;
+    }
+
+    .signimage img {
+        width: 80px;
+    }
+
+    .aboutrow {
+        padding: 0;
+        margin-top: 7rem;
+    }
+
+    .aboutimage img {
+        border-right: none;
+        padding-right: 0;
+    }
+
+    .aboutinfo {
+        margin: 0;
+    }
+
+    .trow {
+        padding: 0;
+    }
+
+    .main-title {
+        font-size: 4rem;
+    }
+
+    .trow h3 {
+        margin-top: 2rem;
+        font-size: 3.7rem;
+    }
+
+    .adata {
+        padding: 2rem;
+
+    }
+
+    .astro:nth-child(odd) .adata {
+        margin-left: 0rem;
+        margin-right: 0rem;
+    }
+
+    .astro:nth-child(even) .adata {
+        margin-right: 0rem;
+        margin-left: 0rem;
+    }
+
+    .srow {
+
+        padding: 0rem;
+
+    }
+
+    .adata h4 {
+        margin-top: 2rem;
+        font-size: 3rem;
+
+    }
+
+    .aimage img {
+
+        height: 22rem;
+    }
+
+    .adata {
+        padding: 3rem;
+
+    }
+
+    .adata h4 {
+        margin-top: 2rem;
+        font-size: 2.3rem;
+
+    }
+
+    .adata {
+        padding: 2rem;
+
+    }
+
+    .wdata img {
+        height: 7rem;
+    }
+
+    .wdata p {
+        max-width: 100%;
+    }
+
+    section {
+        padding-top: 5rem;
+    }
+
+    footer {
+        padding-top: 5rem;
+
+    }
+
+    .srow {
+
+        gap: 4rem 0;
+    }
+
+    .wrow {
+        padding: 0;
+
+    }
+
+    .wdata h5 {
+        font-size: 2.5rem;
+    }
+
+    .hdata h3 {
+        font-size: 3rem;
+    }
+
+    .hlogo img {
+        width: 9rem;
+    }
+
+    .hdetail {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .hrow {
+        gap: 5rem 0;
+        margin-top: 5rem;
+    }
+
+    .hstart {
+        margin-right: 0;
+    }
+
+
+
+    .hmain {
+        font-size: 5.9rem;
+
+    }
+
+    .hsub {
+
+        font-size: 2rem;
+    }
+
+    .button1 {
+        margin: 0 auto;
+    }
+
+    .approw input {
+
+        width: 100%;
+        font-size: 1.6rem;
+
+        padding: 1.5rem 1.5rem;
+    }
+
+    .approw select {
+        width: 100%;
+        font-size: 1.6rem;
+
+        padding: 1.5rem 1.5rem;
+    }
+
+    .approw label {
+        font-size: 2.4rem;
+        margin-bottom: 1rem;
+    }
+
+    .button2 {
+        margin-top: 4rem;
+
+    }
+
+    .button3 {
+        margin-top: 0rem;
+
+    }
+
+    .plan {
+        justify-content: center;
+    }
+
+    .planprice {
+
+        padding: 0.3rem;
+        margin: 0 2rem;
+    }
+
+    .line img {
+        height: 18rem;
+    }
+
+    .pcol p {
+        font-size: 1.4rem;
+    }
+
+    .pcol {
+        padding-top: 0;
+    }
+
+    .prow {
+        gap: 3rem 0;
+    }
+
+    .pcol h4 {
+        margin-top: 2rem;
+        font-size: 5rem;
+        text-align: center;
+    }
+
+    .pcol h6 {
+
+        font-size: 2.2rem;
+
+    }
+
+    .pcol span {
+        font-size: 2.2rem;
+
+    }
+
+    .pltitle {
+        margin-bottom: 4rem;
+        font-size: 5.4rem;
+    }
+
+    .pltitle {
+
+        font-size: 5rem;
+    }
+
+    .pcol img {
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+
+    .client {
+        margin: 0 4rem;
+    }
+
+    .line {
+        margin-bottom: 5rem;
+    }
+
+    .herodata {
+        padding: 4rem 0;
+
+    }
+
+
+    #hero {
+        align-items: center;
+        text-align: center;
+        height: 77vh;
+    }
+
+    .herodata p {
+        font-size: 1.4rem;
+        line-height: 2.5rem;
+    }
+
+    .fcol h6 {
+        font-size: 2.2rem;
+
+    }
+
+    .climg img {
+        height: 35rem;
+    }
+
+    .btn {
+        width: 19rem;
+        margin-top: 0.5rem;
+        font-size: 1.8rem;
+
+    }
+
+    #CLIENT .swiper-button-next:after,
+    #CLIENT .swiper-button-prev:after {
+        font-size: 2.4rem;
+    }
+
+    .herodata h1 {
+        line-height: 6rem;
+        font-size: 4.8rem;
+
+    }
+
+    .adata p {
+        margin-top: 2rem;
+        font-size: 1.6rem;
+    }
+
+    .hdata p {
+        font-size: 1.6rem;
+    }
+    #MEMBERSHIP {
+    
+    padding: 5rem 0;
+
+
+}
+
+    .button5 {
+        display: flex;
+        justify-content: center;
+        margin-top: 2rem;
+    }
+}
+
+
+
+
+/*576 -777   1rem=8px  small  */
+@media screen and (min-width: 576px) {
+    html {
+        font-size: 50%;
+    }
+
+    .signs {
+
+        justify-content: center;
+    }
+
+    .herodata h1 {
+        line-height: 7rem;
+        font-size: 7.2rem;
+
+    }
+
+    .btn {
+        width: 19rem;
+        margin-top: 0.5rem;
+        font-size: 2rem;
+
+    }
+
+    .signdata h4 {
+        font-size: 3.1rem;
+    }
+
+    .signimage img {
+        width: 100px;
+    }
+
+    .aboutrow {
+        padding: 0;
+        margin-top: 7rem;
+    }
+
+    .aboutimage img {
+        border-right: none;
+        padding-right: 0;
+    }
+
+    #CLIENT .swiper-button-next:after,
+    #CLIENT .swiper-button-prev:after {
+        font-size: 3.5rem;
+    }
+
+    .aboutinfo {
+        margin: 0;
+    }
+
+    .trow h3 {
+        margin-top: 2rem;
+        font-size: 4.9rem;
+    }
+
+    .trow {
+
+        padding: 0;
+
+
+    }
+
+
+    .main-title {
+        font-size: 5.2rem;
+    }
+
+    .aboutinfo {
+        margin-left: 0;
+    }
+
+
+    .srow {
+
+        padding: 0rem;
+
+    }
+
+    .astro:nth-child(odd) .adata {
+        margin-left: 0rem;
+        margin-right: 0rem;
+    }
+
+    .astro:nth-child(even) .adata {
+        margin-right: 0rem;
+        margin-left: 0rem;
+    }
+
+    .adata h4 {
+        margin-top: 2rem;
+        font-size: 2.5rem;
+
+    }
+
+    .adata {
+        padding: 3rem;
+    }
+
+    .wdata img {
+        height: 7rem;
+        margin-bottom: 1rem;
+    }
+
+    .wdata h5 {
+        font-size: 2.5rem;
+    }
+
+    .wdata p {
+        text-align: center;
+    }
+
+    section {
+        padding-top: 5rem;
+    }
+
+    footer {
+        padding-top: 5rem;
+
+    }
+
+    .srow {
+
+        gap: 4rem 0;
+    }
+
+    .wrow {
+        padding: 0;
+
+    }
+
+    .hlogo img {
+        width: 7.8rem;
+    }
+
+
+    .hlogo {
+        margin-right: 2rem;
+    }
+
+    .hlogo img {
+        height: 18rem;
+    }
+
+    .hdata h3 {
+        font-size: 3rem;
+    }
+
+    .hlogo img {
+
+        width: 13rem;
+        height: 13rem;
+
+    }
+
+
+    .hdetail {
+        display: flex;
+        justify-content: center;
+    }
+
+    .hrow {
+        gap: 5rem 0;
+    }
+
+    .hmain {
+        font-size: 5.9rem;
+
+    }
+
+    .hsub {
+
+        font-size: 2rem;
+    }
+
+    .button1 {
+        margin: 0 auto;
+    }
+
+    .approw input {
+
+        width: 100%;
+    }
+
+    .approw select {
+        width: 100%;
+    }
+
+    .approw label {
+        font-size: 2.4rem;
+        margin-bottom: 1rem;
+    }
+
+    .button3 {
+        margin-top: 1rem;
+
+    }
+
+    .prow {
+        gap: 3rem 0;
+    }
+
+    .pltitle {
+
+        font-size: 5rem;
+    }
+
+    .pcol img {
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+
+    .plan {
+        justify-content: center;
+    }
+
+    .client {
+        margin: 0 7rem;
+    }
+
+    .herodata {
+        padding: 4rem;
+
+    }
+
+    .herodata h1 {
+
+        font-size: 7rem;
+    }
+
+    .herodata p {
+
+        font-size: 2rem;
+
+    }
+
+    #hero {
+
+        height: 100vh;
+    }
+
+    .line img {
+        height: 22rem;
+    }
+
+    .mapimage img {
+
+        width: 180px;
+
+
+
+    }
+
+    .fcol h6 {
+        font-size: 2.6rem;
+
+    }
+
+    .climg img {
+
+        height: 30rem;
+    }
+
+    .button1 {
+        margin: 3.5rem auto;
+    }
+
+    .pcol h4 {
+        text-align: center;
+    }
+
+    .cldata .vector {
+        position: absolute;
+        top: -3rem;
+        left: -1rem;
+        width: 6rem;
+        height: 5rem;
+    }
+
+    .pcol p {
+        align-items: center;
+        font-size: 1.6rem;
+        margin-bottom: 0;
+    }
+
+    .cldata p {
+        font-size: 1.4rem;
+    }
+     #MEMBERSHIP {
+    
+    padding: 5rem 0;
+
+
+}
+}
+
+/*768 -991  1rem=8px  medium  */
+@media screen and (min-width: 768px) {
+
+
+
+    .aboutimage img {
+        border-right: none;
+        padding-right: 0;
+    }
+
+    .astro:nth-child(odd) .adata {
+        margin-left: 2.2rem;
+        margin-right: 3.5rem;
+    }
+
+    .astro:nth-child(even) .adata {
+        margin-right: 2.2rem;
+        margin-left: 3.5rem;
+    }
+
+    .srow {
+
+        gap: 7rem 0;
+    }
+
+    .aimage img {
+
+        height: 22rem;
+    }
+
+    .wrow {
+
+        justify-content: center;
+    }
+
+    .line img {
+        height: 21rem;
+    }
+
+    .wdata img {
+        height: 9rem;
+        margin-bottom: 2rem;
+    }
+
+
+
+    .wdata p {
+        max-width: 100%;
+    }
+
+    section {
+        padding-top: 8rem;
+    }
+
+    footer {
+        padding-top: 8rem;
+
+    }
+
+
+    .wrow {
+        padding: 0;
+
+    }
+
+    .hlogo img {
+        width: 9.8rem;
+    }
+
+    .hlogo {
+        margin-right: 4rem;
+    }
+
+    .hlogo img {
+        width: 12rem;
+        height: 12rem;
+    }
+
+    .button1 {
+        display: flex;
+        justify-content: flex-start;
+        margin-left: 0;
+        width: 22rem;
+
+    }
+
+    .approw:nth-child(odd) .left {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    .approw:nth-child(even) .left {
+        margin-right: 1rem;
+        margin-left: 1rem;
+    }
+
+    .approw label {
+        font-size: 2.6rem;
+
+    }
+
+    .button2 {
+        margin-top: 3rem;
+
+    }
+
+    .approw {
+        gap: 3.5rem 0;
+    }
+
+    .prow {
+        display: flex;
+        justify-content: center;
+        gap: 3rem 0;
+    }
+
+    .planprice {
+        padding: 1.5rem;
+        margin: 0 4rem;
+
+    }
+
+    .pcol p {
+        align-items: center;
+        font-size: 1.6rem;
+        margin-bottom: 0;
+    }
+
+    .button3 {
+        margin-top: 4rem;
+    }
+     #MEMBERSHIP {
+    
+    padding: 7rem 0;
+
+
+}
+
+    .pcol h4 {
+        margin-top: 2rem;
+        font-size: 4.5rem;
+        text-align: center;
+
+    }
+
+    .pcol h6 {
+
+        font-size: 2.2rem;
+
+    }
+
+    .pcol span {
+        font-size: 2.2rem;
+
+    }
+
+    .prow {
+        gap: 7rem 0;
+    }
+
+    .pcol img {
+        width: 2.7rem;
+        height: 2.7rem;
+    }
+
+    .line img {
+        height: 24rem;
+    }
+
+    .mapimage img {
+
+        width: 200px;
+
+
+    }
+
+    .line {
+        margin-bottom: 5rem;
+    }
+
+    .fcol h6 {
+        font-size: 2.8rem;
+
+    }
+
+    .frow {
+
+        gap: 4rem 0rem;
+    }
+
+    .brow {
+
+        gap: 8rem 0rem;
+    }
+
+    footer {
+        padding-top: 8rem;
+    }
+
+}
+
+/*992-1200  1rem=9px  large  */
+@media screen and (min-width: 992px) {
+    html {
+        font-size: 56.25%;
+    }
+
+    .signimage img {
+        width: 120px;
+    }
+
+    .main-title {
+        font-size: 6rem;
+    }
+
+    .aboutrow {
+        padding: 11rem 0 0 0;
+        margin-top: 0rem;
+    }
+
+    .aboutinfo {
+        margin-left: 9.5rem;
+    }
+    
+
+    .trow {
+        padding-left: 4.4rem;
+    }
+
+    .aboutimage img {
+        border-right: 3px solid var(--secondary_color);
+        padding-right: 9.5rem;
+    }
+
+    .brow img {
+
+        height: 32rem;
+    }
+
+    .line {
+        margin-top: 3rem;
+        margin-bottom: 6rem;
+    }
+
+    .aboutinfo {
+        margin-left: 9.5rem;
+    }
+
+    .adata {
+        padding: 5rem;
+
+    }
+
+    .adata h4 {
+        margin-top: 3rem;
+        font-size: 3rem;
+
+    }
+
+    .herodata p {
+        margin-top: 3rem;
+    }
+
+    section {
+        padding-top: 11rem;
+    }
+
+    footer {
+        padding-top: 11rem;
+
+    }
+
+    .wdata h5 {
+        font-size: 2.8rem;
+    }
+
+    .hdata h3 {
+        font-size: 4rem;
+    }
+
+    .approw input {
+        font-size: 2.2rem;
+    }
+
+    .approw select {
+
+        font-size: 2.2rem;
+    }
+
+    .approw label {
+
+        font-size: 2.8rem;
+
+    }
+
+    .herodata {
+        padding: 7rem;
+
+    }
+
+    .herodata h1 {
+        line-height: 9rem;
+        font-size: 9rem;
+    }
+
+    .aboutdata p {
+        padding-top: 4.5rem;
+        max-width: 46rem;
+    }
+
+    .button3 {
+        margin-top: 2rem;
+
+    }
+
+    .trow p {
+        padding-top: 4.5rem;
+    }
+
+    .wrow {
+        margin-top: 5rem;
+    }
+
+    .button5 {
+        display: flex;
+        justify-content: flex-start;
+        margin: 4rem 0;
+    }
+
+    .hrow {
+        margin-top: 6rem;
+    }
+
+    .planprice {
+        padding: 1.3rem;
+        margin: 0 1rem;
+        border: 2px solid white;
+    }
+
+    .plan {
+        margin-top: 2.5rem;
+    }
+
+    .pcol p {
+        margin-left: 0.9rem;
+    }
+
+    .pcol h4 {
+        margin-top: 2rem;
+        font-size: 4.8rem;
+
+    }
+
+    .pcol h6 {
+
+        font-size: 2.2rem;
+
+    }
+
+    .line img {
+        height: 21rem;
+    }
+
+    .pcol span {
+        font-size: 2.2rem;
+
+    }
+
+    .pcol p {
+        align-items: center;
+        font-size: 1.5rem;
+        margin-bottom: 0;
+    }
+
+    .pcol img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+ #MEMBERSHIP {
+    
+    padding: 9rem 0;
+
+
+}
+    .pltitle {
+
+        font-size: 6rem;
+    }
+
+
+
+
+}
+
+/*1200-1400   1rem=9px  extra large  */
+@media screen and (min-width: 1200px) {
+    .signdata h4 {
+        font-size: 4.1rem;
+    }
+
+    .signs {
+
+        justify-content: space-between;
+    }
+
+    .main-title {
+        font-size: 7rem;
+    }
+
+    .herodata h1 {
+        padding: 0;
+        line-height: 12rem;
+    }
+
+    .trow h3 {
+        font-size: 6rem;
+    }
+
+    .blogdata h6 {
+        padding: 0 2.3rem 1rem 0;
+
+    }
+
+    .line {
+        margin-top: 3.5rem;
+        margin-bottom: 7rem;
+    }
+
+    .aboutimage img {
+        border-right: 3px solid var(--secondary_color);
+        padding-right: 11.5rem;
+    }
+
+    .aboutinfo {
+        margin-left: 11.5rem;
+    }
+
+     #MEMBERSHIP {
+    
+    padding: 11rem 0;
+
+
+}
+
+    .astro:nth-child(odd) .adata {
+        margin-left: 7.2rem;
+        margin-right: 5.5rem;
+    }
+
+    .astro:nth-child(even) .adata {
+        margin-right: 7.2rem;
+        margin-left: 5.5rem;
+    }
+
+    .srow {
+
+        gap: 11rem 0;
+    }
+
+    .adata h4 {
+        margin-top: 3rem;
+        font-size: 3.5rem;
+
+    }
+
+    .adata {
+        padding: 4rem;
+
+    }
+
+    .views {
+        margin-top: 8rem;
+
+    }
+
+    .wdata img {
+        height: 11rem;
+        margin-bottom: 3rem;
+    }
+
+    .wdata h5 {
+        font-size: 2.9rem;
+    }
+
+    section {
+        padding-top: 13rem;
+    }
+
+    footer {
+        padding-top: 13rem;
+
+    }
+
+    line {
+
+        margin-bottom: 7rem;
+    }
+
+    .wrow {
+        padding: 0;
+
+    }
+
+    .trow p {
+        padding-top: 6.5rem;
+    }
+
+
+
+    .hlogo {
+        margin-right: 3rem;
+    }
+
+    .hdata h3 {
+        font-size: 4.4rem;
+    }
+
+    .hlogo img {
+        width: 12rem;
+        /* height: 15rem; */
+    }
+
+    .hdata p {
+        font-size: 1.6rem;
+
+    }
+
+    .hdetail {
+        display: flex;
+        align-items: center;
+
+
+    }
+
+    .approw input {
+        font-size: 1.8rem;
+        padding: 1.5rem 2.5rem;
+    }
+
+    .approw select {
+        font-size: 1.8rem;
+        padding: 1.5rem 2.5rem;
+    }
+
+    .button1 {
+        text-align: center;
+        justify-content: flex-start;
+        /* margin-left: 0rem; */
+        width: 25rem;
+
+    }
+
+    .approw:nth-child(odd) .left {
+        margin-left: 2rem;
+        margin-right: 2rem;
+    }
+
+    .approw:nth-child(even) .left {
+        margin-right: 2rem;
+        margin-left: 2rem;
+    }
+
+    .approw label {
+        font-size: 3rem;
+    }
+
+
+
+    .planprice {
+        padding: 3.5rem;
+        margin: 0 2.5rem;
+        border: 2px solid white;
+    }
+
+    .plan {
+        margin-top: 2.5rem;
+    }
+
+    .pltitle {
+
+        font-size: 7rem;
+    }
+
+    .line img {
+        height: 27rem;
+    }
+
+    .fcol h6 {
+        font-size: 3rem;
+
+    }
+
+    .brow {
+        gap: 8rem 0rem;
+    }
+
+    .button2 {
+        margin-top: 7rem;
+    }
+
+    .btn {
+        width: 24rem;
+        margin-left: 2rem;
+
+    }
+
+    .line img {
+        height: 24rem;
+    }
+
+}
+
+/*1200-1400  1rem=10px  extra extra large  */
+@media screen and (min-width: 1400px) {
+    html {
+        font-size: 62.5%;
+    }
+
+    .signimage img {
+        width: 150px;
+    }
+
+    .blogdata h6 {
+        padding: 0 0rem 1rem 0;
+    }
+
+    .aimage img {
+
+        height: 29rem;
+    }
+
+    .wdata img {
+        height: 13rem;
+        margin-bottom: 4rem;
+    }
+
+    .blogdata h6 {
+        padding: 0px 0.3rem 1rem 0;
+    }
+
+    section {
+        padding-top: 15rem;
+    }
+
+    footer {
+        padding-top: 15rem;
+
+    }
+
+    .hstart {
+        margin-right: auto;
+    }
+
+    .line img {
+        height: 27rem;
+    }
+
+    .frow {
+
+        gap: 4rem 1rem;
+    }
+
+    line {
+
+        margin-bottom: 8rem;
+    }
+
+    .mapimage img {
+        width: 250px;
+
+
+    }
+}
+
+/*1800-any   1rem=10px  */
+@media screen and (min-width: 1800px) {
+    .container {
+        max-width: 160rem;
+    }
+
+    .signdata h4 {
+        font-size: 5.1rem;
+    }
+
+
+
+    .astro:nth-child(odd) .adata {
+        margin-left: 4.2rem;
+        margin-right: 7.5rem;
+    }
+
+    .astro:nth-child(even) .adata {
+        margin-right: 4.2rem;
+        margin-left: 7.5rem;
+    }
+
+    .frow {
+
+        gap: 4rem 8rem;
+    }
+
+    .aimage img {
+
+        height: 37rem;
+    }
+
+    .adata {
+        padding: 6rem;
+
+    }
+
+    .adata h4 {
+        margin-top: 5rem;
+        font-size: 4.5rem;
+
+    }
+
+    .wdata img {
+        height: 15rem;
+    }
+
+    .wdata h5 {
+        font-size: 3.2rem;
+    }
+
+    section {
+        padding-top: 20rem;
+    }
+
+    footer {
+        padding-top: 20rem;
+
+    }
+
+    .srow {
+
+        gap: 15rem 0;
+    }
+
+    .views {
+        margin-top: 10rem;
+
+    }
+
+    .wrow {
+        padding: 0;
+
+    }
+
+    .hlogo img {
+        height: 16.8rem;
+    }
+
+    .hlogo {
+        margin-right: 6rem;
+    }
+
+    line {
+
+        margin-bottom: 10rem;
+    }
+
+    .hdata h3 {
+        font-size: 5.4rem;
+    }
+
+    .hlogo img {
+        width: 18rem;
+        height: 18rem;
+    }
+
+    .button1 {
+        justify-content: flex-start;
+        margin-left: 4rem;
+        width: 30rem;
+
+    }
+
+    .approw:nth-child(odd) .left {
+        margin-left: 4rem;
+        margin-right: 4rem;
+    }
+
+    .approw:nth-child(even) .left {
+        margin-right: 4rem;
+        margin-left: 4rem;
+    }
+
+    .line img {
+        height: 30rem;
+    }
+
+    .approw label {
+        font-size: 3.2rem;
+    }
+
+    .pcol img {
+        width: 5rem;
+        height: 5rem;
+    }
+
+    .herodata {
+        padding-top: 13.5rem;
+
+    }
+
+    .herodata h1 {
+        color: var(--secondary_color);
+        font-size: 13rem;
+        font-weight: bold;
+        line-height: 16rem;
+    }
+
+    #hero {
+        height: 100vh;
+    }
+
+    .btn {
+        width: 30rem;
+    }
+
+    .climg img {
+        width: 100%;
+        height: 55rem;
+    }
+
+    .fcol h6 {
+        font-size: 3.2rem;
+
+    }
+
+    .line {
+        margin-top: 5rem;
+        margin-bottom: 12rem;
+    }
+
+
+    .line img {
+        height: 30rem;
+    }
+
+    .trow h3 {
+        font-size: 7rem;
+    }
+
+    .trow p {
+        padding-top: 8.5rem;
+    }
+
+    .btn {
+        width: 30rem;
+    }
+}
